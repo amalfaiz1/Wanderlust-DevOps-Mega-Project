@@ -30,7 +30,7 @@ pipeline {
         stage('Git: Code Checkout') {
             steps {
                 script{
-                    code_checkout("https://github.com/NotHarshhaa/DevOps-Projects/DevOps-Project-40/Devops-Mega-Project-Jenkins-ArgoCD-EKS","master")
+                  code_checkout("https://github.com/amalfaiz1/Wanderlust-DevOps-Mega-Project.git","main")
                 }
             }
         }
