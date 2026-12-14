@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.sample
+!.env.example
+**/.env
+**/.env.*
+!**/.env.sample
+!**/.env.example
+*.pem
+*.key
+node_modules/
