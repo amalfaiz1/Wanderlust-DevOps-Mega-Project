@@ -54,7 +54,7 @@ pipeline {
         stage("SonarQube: Code Analysis"){
             steps{
                 script{
-                    sonarqube_analysis("SonarQube","Wanderlust","wanderlust")
+                    sonarqube_analysis("SonarQube","Wanderlust","Wanderlust")
                 }
             }
         }
