@@ -16,7 +16,7 @@ resource "aws_security_group" "allow_user_to_connect" {
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
-    cidr_blocks = ["0.0.0.0/0"]
+    cidr_blocks = ["111.92.105.211/32"]
   }
 
   egress {
