@@ -6,7 +6,7 @@ pipeline {
     parameters {
         string(name: 'FRONTEND_DOCKER_TAG', defaultValue: '', description: 'Frontend Docker image tag')
         string(name: 'BACKEND_DOCKER_TAG', defaultValue: '', description: 'Backend Docker image tag')
-        string(name: 'VITE_API_PATH', defaultValue: 'http://13.203.157.61:31100', description: 'Backend API URL for frontend')
+        string(name: 'VITE_API_PATH', defaultValue: 'http://15.252.17.164:31100', description: 'Backend API URL for frontend')
     }
 
     stages {
@@ -125,3 +125,4 @@ pipeline {
     }
 
 }
+
